@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7f8fc">
+<title>ICONIC AWARDS — Your Talent. Your Moment.</title>
+<style>
+:root{--bg:#090914;--panel:#131326;--panel2:#1b1b35;--gold:#ffd166;--pink:#ff4fa3;--cyan:#56e0e8;--muted:#a6a6c2;--white:#f8f7ff;--line:#ffffff18}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#38204c 0,transparent 30%),radial-gradient(circle at 0% 30%,#172b50 0,transparent 28%),var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial}
+button,input,textarea,select{font:inherit}button{cursor:pointer;border:0}.wrap{width:min(1160px,92%);margin:auto}.topbar{position:sticky;top:0;z-index:20;background:#090914d9;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:950;letter-spacing:2px;font-size:1.15rem}.brand b{color:var(--gold)}.navlinks{display:flex;gap:22px;align-items:center}.navlinks a{color:var(--muted);text-decoration:none;font-size:.92rem}.navlinks a:hover{color:white}.actions{display:flex;gap:10px;align-items:center}.btn{padding:11px 17px;border-radius:12px;font-weight:800;transition:.2s;display:inline-flex;align-items:center;justify-content:center;gap:8px}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.primary{background:linear-gradient(100deg,var(--gold),#ff9f43);color:#21152b}.ghost{background:#ffffff10;border:1px solid var(--line);color:white}.pink{background:linear-gradient(100deg,var(--pink),#9b63ff);color:white}.hero{padding:82px 0 58px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}.eyebrow{color:var(--cyan);font-size:.78rem;font-weight:900;letter-spacing:3px;text-transform:uppercase}.hero h1{font-size:clamp(2.8rem,6vw,5.5rem);line-height:.98;margin:16px 0 20px;letter-spacing:-3px}.gradient{background:linear-gradient(90deg,var(--gold),var(--pink),var(--cyan));background-clip:text;color:transparent}.hero p{color:var(--muted);font-size:1.08rem;line-height:1.7;max-width:570px}.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-art{min-height:360px;position:relative;display:grid;place-items:center}.orb{width:min(330px,75vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 28%,#fff8 0 2%,transparent 20%),conic-gradient(from 30deg,var(--gold),var(--pink),#8c68ff,var(--cyan),var(--gold));box-shadow:0 0 90px #d64fa355;animation:float 5s ease-in-out infinite;display:grid;place-items:center}.orb-inner{width:75%;height:75%;border-radius:50%;background:linear-gradient(145deg,#17172d,#090914);border:1px solid #ffffff30;display:grid;place-items:center;text-align:center}.trophy{font-size:6rem;filter:drop-shadow(0 12px 25px #ffb83366)}.orb-inner strong{display:block;letter-spacing:4px;color:var(--gold)}.float-tag{position:absolute;padding:12px 16px;border:1px solid #ffffff2b;background:#15152be8;border-radius:14px;box-shadow:0 12px 35px #0005;font-weight:800}.tag1{top:12%;left:0}.tag2{right:0;bottom:14%}@keyframes float{50%{transform:translateY(-14px) rotate(4deg)}}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 68px}.stat{background:#ffffff08;border:1px solid var(--line);padding:19px;border-radius:18px;text-align:center}.stat strong{display:block;font-size:1.6rem;color:var(--gold)}.stat span{color:var(--muted);font-size:.85rem}.section{padding:48px 0 64px}.section-head{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:24px}.section h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:8px 0}.sub{color:var(--muted);line-height:1.6}.filters{display:flex;gap:8px;flex-wrap:wrap}.chip{background:#ffffff0c;border:1px solid var(--line);padding:9px 13px;border-radius:999px;color:var(--muted)}.chip.active{background:#ffd16620;color:var(--gold);border-color:#ffd16666}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.post{background:linear-gradient(160deg,#1a1a34,#111120);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.25s}.post:hover{transform:translateY(-5px);border-color:#ffd16666}.media{height:205px;background:linear-gradient(135deg,#31315a,#50244e);display:grid;place-items:center;overflow:hidden}.media img,.media video{width:100%;height:100%;object-fit:cover}.placeholder{font-size:3.8rem}.post-body{padding:17px}.post-top{display:flex;justify-content:space-between;gap:8px;align-items:center}.creator{font-size:.85rem;color:var(--cyan)}.category{font-size:.72rem;color:var(--gold);background:#ffd16617;padding:6px 9px;border-radius:30px}.post h3{margin:12px 0 7px}.post p{color:var(--muted);font-size:.9rem;line-height:1.5;min-height:40px}.post-foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:13px;margin-top:12px}.counts{color:var(--muted);font-size:.83rem}.vote{padding:9px 13px;border-radius:10px;background:linear-gradient(100deg,var(--pink),#895cff);color:white;font-weight:800}.empty{padding:40px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:18px;grid-column:1/-1}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{background:linear-gradient(145deg,#19192f,#11111f);border:1px solid var(--line);border-radius:22px;padding:25px}.panel h3{margin-top:0}.wallet-number{font-size:2.5rem;color:var(--gold);font-weight:950}.payment-options{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.payment-options .btn{flex:1}.tier{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--line);gap:10px}.tier:last-child{border:0}.tier strong{color:var(--gold)}.gamebox{background:radial-gradient(circle at 90% 0%,#4c2364,#17172d 55%,#111120);border:1px solid #ffffff20;border-radius:22px;padding:28px;display:flex;justify-content:space-between;gap:20px;align-items:center}.gamebox .big{font-size:3.5rem}.gamebox p{color:#c5c2dd;max-width:560px;line-height:1.6}.footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:.85rem}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.modal{position:fixed;inset:0;background:#000b;z-index:50;display:none;place-items:center;padding:18px}.modal.open{display:grid}.dialog{width:min(460px,100%);background:#17172c;border:1px solid #ffffff2b;border-radius:22px;padding:25px;position:relative;max-height:90vh;overflow:auto}.close{position:absolute;right:17px;top:13px;background:#ffffff12;color:white;border-radius:50%;width:34px;height:34px}.dialog h2{margin:4px 0 8px}.field{display:grid;gap:7px;margin:14px 0}.field label{font-size:.85rem;color:#c8c6df}.field input,.field textarea,.field select{width:100%;padding:12px 13px;border-radius:11px;background:#0d0d1a;border:1px solid #ffffff25;color:white;outline:none}.field input:focus,.field textarea:focus{border-color:var(--cyan)}.switch{color:var(--cyan);cursor:pointer;text-decoration:underline}.notice{color:var(--muted);font-size:.78rem;line-height:1.5}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,120px);background:#242442;border:1px solid #ffffff33;padding:13px 18px;border-radius:12px;z-index:80;transition:.3s;box-shadow:0 12px 35px #0008}.toast.show{transform:translate(-50%,0)}.user-pill{color:var(--cyan);font-size:.85rem}.hide{display:none!important}
+@media(max-width:800px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding-top:55px}.hero-art{min-height:290px}.cards{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}}
+@media(max-width:540px){.nav{height:66px}.brand{font-size:1rem}.actions .btn{padding:9px 11px;font-size:.82rem}.hero h1{letter-spacing:-1.5px}.stats{gap:7px}.stat{padding:13px 5px}.stat strong{font-size:1.25rem}.stat span{font-size:.72rem}.cards{grid-template-columns:1fr}.section-head{display:block}.filters{margin-top:15px}.gamebox{display:block}.gamebox .btn{margin-top:8px}.panel{padding:20px}}
+
+.award-tools{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:20px 0 24px}
+.award-search{flex:1;min-width:220px;padding:13px 15px;border-radius:12px;background:#111120;border:1px solid var(--line);color:white;outline:none}
+.award-search:focus{border-color:var(--cyan)}
+.award-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.award-card{display:flex;align-items:center;gap:13px;padding:17px;background:linear-gradient(145deg,#1b1b35,#111120);border:1px solid var(--line);border-radius:15px;min-height:84px;transition:.2s}
+.award-card:hover{transform:translateY(-3px);border-color:#ffd16677}
+.award-num{flex:0 0 36px;height:36px;border-radius:11px;display:grid;place-items:center;background:#ffd16618;color:var(--gold);font-weight:900}
+.award-name{font-weight:750;line-height:1.35}
+.award-count{color:var(--muted);font-size:.8rem;margin-top:4px}
+@media(max-width:800px){.award-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:540px){.award-grid{grid-template-columns:1fr}.award-card{min-height:72px}}
+
+
+/* ICONIC AWARDS — light theme overrides */
+:root{
+ --bg:#f5f6fb;--panel:#ffffff;--panel2:#f0eff8;
+ --gold:#b77900;--pink:#d92f83;--cyan:#087f91;
+ --muted:#62647a;--white:#24243a;--line:#22224418;
+}
+html{color-scheme:light}
+body{
+ background:radial-gradient(circle at 80% 0%,#f3e8ff 0,transparent 32%),
+ radial-gradient(circle at 0% 30%,#e8f4ff 0,transparent 30%),#f7f8fc;
+ color:#24243a;
+}
+.topbar{background:#ffffffed;border-bottom:1px solid #25254518;box-shadow:0 5px 22px #1b1b3510}
+.brand{color:#24243a}
+.navlinks a{color:#62647a}
+.navlinks a:hover{color:#17172b}
+.ghost{background:#ffffff;border:1px solid #dcddea;color:#34344d}
+.hero p,.sub{color:#62647a}
+.stat{background:#ffffff;border:1px solid #e4e5ef;box-shadow:0 8px 24px #25254508}
+.panel,.post{background:#ffffff;border:1px solid #e4e5ef;box-shadow:0 10px 28px #2525450a}
+.post:hover{border-color:#d8ad50}
+.media{background:linear-gradient(135deg,#eee8ff,#fce8f2)}
+.category{background:#fff5d9;color:#8a5a00}
+.creator{color:#087f91}
+.post p{color:#62647a}
+.counts{color:#62647a}
+.post-foot{border-top:1px solid #e8e8f0}
+.chip{background:#ffffff;border:1px solid #e0e1ec;color:#62647a}
+.chip.active{background:#fff2cc;color:#8a5a00;border-color:#e8c66c}
+.wallet-number{color:#a56b00}
+.tier{border-bottom:1px solid #e8e8f0}
+.tier strong{color:#a56b00}
+.gamebox{background:linear-gradient(125deg,#f0eaff,#e9f8ff 55%,#fff0f6);border:1px solid #e2d8f5;color:#29243d}
+.gamebox p{color:#62647a}
+.footer{border-top:1px solid #e2e3ed;color:#62647a}
+.dialog{background:#ffffff;border:1px solid #dedfeb;color:#24243a;box-shadow:0 24px 80px #15152d30}
+.close{background:#f0f0f6;color:#24243a}
+.field label{color:#55566e}
+.field input,.field textarea,.field select{background:#fbfbfe;border:1px solid #dfe0eb;color:#24243a}
+.notice{color:#686a80}
+.user-pill{color:#087f91}
+.award-card{background:#ffffff;border:1px solid #e4e5ef;box-shadow:0 8px 22px #25254508}
+.award-card:hover{border-color:#d8ad50}
+.award-search{background:#ffffff;border:1px solid #dfe0eb;color:#24243a}
+.float-tag{background:#ffffffed;border:1px solid #e2e2ed;color:#303047;box-shadow:0 12px 35px #25254518}
+.orb-inner{background:linear-gradient(145deg,#ffffff,#f4f1fb);border:1px solid #ffffffaa}
+.orb-inner small{color:#62647a!important}
+.modal{background:#20203980}
+.toast{background:#ffffff;color:#24243a;border:1px solid #dedfeb;box-shadow:0 12px 35px #25254520}
+.empty{border-color:#dfe0eb;color:#62647a}
+@media(max-width:540px){
+ .topbar{background:#ffffffed}
+}
+
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap nav">
+  <a class="brand" href="#" style="color:white;text-decoration:none">ICONIC <b>AWARDS</b></a>
+  <nav class="navlinks"><a href="#discover">Discover</a><a href="#categories">Awards</a><a href="#how">How it works</a><a href="#wallet">Tokens</a><a href="#play">Entertainment</a></nav>
+  <div class="actions"><span id="userLabel" class="user-pill hide"></span><button id="loginBtn" class="btn ghost">Log in</button><button id="joinBtn" class="btn primary">Join now</button><button id="logoutBtn" class="btn ghost hide">Log out</button></div>
+</div></header>
+<main>
+<section class="wrap hero">
+ <div><div class="eyebrow">THE STAGE IS YOURS</div><h1>Talent deserves<br><span class="gradient">the spotlight.</span></h1><p>Discover extraordinary creators, share your best work and let the people decide who deserves to be ICONIC. Your moment starts here.</p>
+ <div class="hero-buttons"><button class="btn primary" onclick="openAuth('register')">Create your account <span>→</span></button><a class="btn ghost" href="#discover" style="text-decoration:none">Explore nominees</a></div>
+ </div>
+ <div class="hero-art"><div class="orb"><div class="orb-inner"><div><div class="trophy">🏆</div><strong>BE ICONIC</strong><small style="color:#aaa">2026 • COMMUNITY AWARDS</small></div></div></div><div class="float-tag tag1">✨ Your talent. Your moment.</div><div class="float-tag tag2">🔥 Let the votes speak</div></div>
+</section>
+<section class="wrap stats"><div class="stat"><strong id="creatorCount">0</strong><span>Creators featured</span></div><div class="stat"><strong id="voteCount">0</strong><span>Community votes</span></div><div class="stat"><strong>∞</strong><span>Possibilities</span></div></section>
+<section class="section wrap" id="discover"><div class="section-head"><div><div class="eyebrow">THE COMMUNITY STAGE</div><h2>Discover the <span class="gradient">next ICONIC.</span></h2><div class="sub">Explore creator submissions and support the work you love.</div></div><div class="filters"><button class="chip active" data-filter="All">All</button><button class="chip" data-filter="Music">Music</button><button class="chip" data-filter="Dance">Dance</button><button class="chip" data-filter="Fashion">Fashion</button><button class="chip" data-filter="Other">Other</button></div></div>
+<div class="cards" id="postGrid"></div>
+</section>
+
+<section class="section wrap" id="categories">
+ <div class="eyebrow">THE AWARD CATEGORIES</div>
+ <h2>30 ways to become <span class="gradient">ICONIC.</span></h2>
+ <p class="sub">Explore the official photography award categories. Find the category that celebrates your talent, creativity and impact.</p>
+ <div class="award-tools">
+  <input class="award-search" id="awardSearch" type="search" placeholder="Search award categories..." aria-label="Search award categories">
+  <span class="sub" id="awardResultCount">30 categories</span>
+ </div>
+ <div class="award-grid" id="awardGrid"></div>
+</section>
+
+<section class="section wrap" id="how"><div class="eyebrow">SIMPLE. FAIR. COMMUNITY-POWERED.</div><h2>How ICONIC works</h2><div class="cards">
+ <article class="panel"><div class="big">👤</div><h3>01. Create your profile</h3><p class="sub">Register, set up your creator profile and tell the community what makes your work special.</p></article>
+ <article class="panel"><div class="big">🎬</div><h3>02. Share your best work</h3><p class="sub">Upload an original photo or video, choose a category and publish your entry for the community.</p></article>
+ <article class="panel"><div class="big">🗳️</div><h3>03. Get discovered</h3><p class="sub">People can support entries with votes. Transparent rules and visible totals keep the experience clear.</p></article>
+</div></section>
+<section class="section wrap" id="wallet"><div class="eyebrow">SUPPORT THE CREATORS</div><h2>Your wallet, your votes.</h2><div class="two">
+ <div class="panel"><h3>My token wallet</h3><div class="wallet-number"><span id="tokenBalance">0</span> <small style="font-size:1rem">TOKENS</small></div><p class="sub">Sign in to view your account balance and purchase voting tokens.</p><div class="payment-options"><button class="btn primary" onclick="paymentInfo('M-Pesa')">🟢 M-Pesa</button><button class="btn ghost" onclick="paymentInfo('Airtel Money')">🔴 Airtel Money</button></div><p class="notice">Payments are not active in this preview. Live payments require verified merchant accounts, server-side callbacks and transaction reconciliation.</p></div>
+ <div class="panel"><h3>How voting token rates work</h3><p class="sub">The final platform can apply a published rate schedule based on each entry's like-count band. Example configuration:</p>
+ <div class="tier"><span>0–99 likes</span><strong>1 token / vote</strong></div><div class="tier"><span>100–499 likes</span><strong>2 tokens / vote</strong></div><div class="tier"><span>500–999 likes</span><strong>3 tokens / vote</strong></div><div class="tier"><span>1,000+ likes</span><strong>4 tokens / vote</strong></div>
+ <p class="notice">Illustrative settings only. Publish exact prices in KSh and explain the pricing formula before accepting real payments. Likes and paid votes should be tracked separately.</p></div>
+</div></section>
+<section class="section wrap" id="play"><div class="eyebrow">WHILE YOU EXPLORE</div><h2>A little fun between votes.</h2><div class="gamebox"><div><div class="big">🎯</div><h3>ICONIC Tap Challenge</h3><p>A free, no-cash mini challenge to keep the energy going. No deposits, wagers or cash prizes — just a quick score challenge while you discover creators.</p><div id="gameScore" style="font-weight:900;color:var(--gold)">Your score: 0</div></div><div><button class="btn pink" id="tapGame">Tap to play</button><p class="notice">Hotspin or any real-money casino product is not bundled into this preview. It requires a separate authorised provider agreement and applicable Kenyan gaming approvals, age verification and responsible-gambling safeguards.</p></div></div></section>
+</main>
+<footer class="footer"><div class="wrap footer-row"><div><b style="color:white;letter-spacing:2px">ICONIC AWARDS</b><div>Celebrate talent. Elevate creators.</div></div><div>© 2026 ICONIC AWARDS · Preview build</div><div>Community guidelines · Privacy · Support</div></div></footer>
+
+<div class="modal" id="authModal"><div class="dialog"><button class="close" onclick="closeModal('authModal')">×</button><div class="eyebrow">WELCOME TO THE STAGE</div><h2 id="authTitle">Create your account</h2><p class="sub" id="authSub">Join the ICONIC community.</p>
+<form id="authForm"><div class="field" id="nameField"><label>Your name</label><input id="fullName" placeholder="e.g. Amina" autocomplete="name"></div>
+<div class="field"><label>Phone number</label><input id="phone" placeholder="+2547XXXXXXXX" inputmode="tel"></div>
+<div class="field"><label>Password</label><input id="password" type="password" placeholder="At least 8 characters" autocomplete="new-password"></div>
+<button class="btn primary" style="width:100%;margin-top:6px" type="submit" id="authSubmit">Create account</button></form>
+<div style="text-align:center;margin:16px 0;color:var(--muted)">or</div><button class="btn ghost" style="width:100%" onclick="toast('Google sign-in needs OAuth credentials and a configured backend.')">Continue with Google</button>
+<p class="notice" style="margin-top:16px">Preview only: accounts are stored in this browser for demonstration. Production authentication must use secure server-side password hashing, phone OTP verification and Google OAuth. Never reuse a password you use elsewhere.</p>
+<p style="text-align:center"> <span id="switchText">Already registered?</span> <span class="switch" id="switchAuth">Log in</span></p>
+</div></div>
+<div class="modal" id="postModal"><div class="dialog"><button class="close" onclick="closeModal('postModal')">×</button><div class="eyebrow">SHOW THE WORLD</div><h2>Submit your content</h2><p class="sub">Share something original that deserves the spotlight.</p>
+<form id="postForm"><div class="field"><label>Title</label><input id="postTitle" required maxlength="70" placeholder="Give your entry a title"></div><div class="field"><label>Category</label><select id="postCategory"><option>Music</option><option>Dance</option><option>Fashion</option><option>Other</option></select></div><div class="field"><label>Tell us about it</label><textarea id="postDescription" rows="3" maxlength="240" placeholder="A short description"></textarea></div><div class="field"><label>Photo or video (max 4 MB in this preview)</label><input id="postFile" type="file" accept="image/*,video/*"></div><button class="btn primary" type="submit" style="width:100%">Publish entry</button></form><p class="notice">Production uploads need secure object storage, file validation, moderation and content reporting.</p></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const $=s=>document.querySelector(s);let mode='register',currentUser=null,filter='All',score=0;
+const starter=[
+{id:1,title:'Golden Hour Sessions',creator:'Nia K.',category:'Music',description:'A little original melody made with love.',likes:128,votes:42,emoji:'🎤'},
+{id:2,title:'Move With Purpose',creator:'The Motion Crew',category:'Dance',description:'Energy, rhythm and a story in every step.',likes:86,votes:31,emoji:'💃'},
+{id:3,title:'Streetwear Reimagined',creator:'Kito Designs',category:'Fashion',description:'Everyday style with a bold creative twist.',likes:514,votes:103,emoji:'👟'}
+];
+function getPosts(){return JSON.parse(localStorage.getItem('ia_posts')||'null')||starter}
+function savePosts(p){localStorage.setItem('ia_posts',JSON.stringify(p))}
+function users(){return JSON.parse(localStorage.getItem('ia_users')||'[]')}
+function render(){
+ const posts=getPosts().filter(p=>filter==='All'||p.category===filter),grid=$('#postGrid');grid.innerHTML='';
+ if(!posts.length)grid.innerHTML='<div class="empty">No entries in this category yet. Be the first to submit your work.</div>';
+ posts.forEach(p=>{const card=document.createElement('article');card.className='post';const media=document.createElement('div');media.className='media';
+ if(p.dataUrl){if(p.fileType&&p.fileType.startsWith('video/')){const v=document.createElement('video');v.src=p.dataUrl;v.controls=true;media.append(v)}else{const im=document.createElement('img');im.src=p.dataUrl;im.alt=p.title;media.append(im)}}else{const ph=document.createElement('div');ph.className='placeholder';ph.textContent=p.emoji||'✨';media.append(ph)}
+ const body=document.createElement('div');body.className='post-body';body.innerHTML=`<div class="post-top"><span class="creator"></span><span class="category"></span></div><h3></h3><p></p><div class="post-foot"><span class="counts"></span><button class="vote">Vote · ${rate(p.likes)} token${rate(p.likes)>1?'s':''}</button></div>`;
+ body.querySelector('.creator').textContent='@'+p.creator;body.querySelector('.category').textContent=p.category;body.querySelector('h3').textContent=p.title;body.querySelector('p').textContent=p.description||'Creator submission';body.querySelector('.counts').textContent=`♥ ${p.likes} likes  ·  ${p.votes} votes`;body.querySelector('.vote').onclick=()=>vote(p.id);card.append(media,body);grid.append(card)});
+ $('#creatorCount').textContent=new Set(getPosts().map(p=>p.creator)).size;$('#voteCount').textContent=getPosts().reduce((a,p)=>a+(p.votes||0),0);
+}
+function rate(l){return l>=1000?4:l>=500?3:l>=100?2:1}
+function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),3000)}
+function openAuth(m){mode=m;$('#authTitle').textContent=m==='register'?'Create your account':'Welcome back';$('#authSub').textContent=m==='register'?'Join the ICONIC community.':'Log in with your registered phone and password.';$('#authSubmit').textContent=m==='register'?'Create account':'Log in';$('#nameField').classList.toggle('hide',m==='login');$('#switchText').textContent=m==='register'?'Already registered?':'New to ICONIC?';$('#switchAuth').textContent=m==='register'?'Log in':'Create an account';$('#authModal').classList.add('open')}
+function closeModal(id){$('#'+id).classList.remove('open')}
+$('#switchAuth').onclick=()=>openAuth(mode==='register'?'login':'register');
+$('#loginBtn').onclick=()=>openAuth('login');$('#joinBtn').onclick=()=>openAuth('register');
+$('#authForm').onsubmit=e=>{e.preventDefault();const phone=$('#phone').value.trim(),pass=$('#password').value,name=$('#fullName').value.trim();if(!/^\+2547\d{8}$/.test(phone)){toast('Use the format +2547XXXXXXXX.');return}if(pass.length<8){toast('Password must be at least 8 characters.');return}
+ let list=users();if(mode==='register'){if(!name){toast('Please enter your name.');return}if(list.some(u=>u.phone===phone)){toast('That phone number is already registered.');return}list.push({phone,name,pass});localStorage.setItem('ia_users',JSON.stringify(list));currentUser={phone,name};}
+ else{const u=list.find(u=>u.phone===phone&&u.pass===pass);if(!u){toast('Phone number or password is incorrect.');return}currentUser={phone:u.phone,name:u.name}}
+ localStorage.setItem('ia_session',JSON.stringify(currentUser));updateUser();closeModal('authModal');toast('Welcome to ICONIC, '+currentUser.name+'!');};
+function updateUser(){const s=JSON.parse(localStorage.getItem('ia_session')||'null');currentUser=s;$('#userLabel').classList.toggle('hide',!s);$('#userLabel').textContent=s?'Hi, '+s.name:'';$('#loginBtn').classList.toggle('hide',!!s);$('#joinBtn').classList.toggle('hide',!!s);$('#logoutBtn').classList.toggle('hide',!s);$('#tokenBalance').textContent=s?(localStorage.getItem('ia_tokens_'+s.phone)||'0'):'0';if(s&&!$('#submitEntry')){const b=document.createElement('button');b.id='submitEntry';b.className='btn primary';b.textContent='+ Submit your content';b.onclick=()=>$('#postModal').classList.add('open');$('.section-head').append(b)}}
+$('#logoutBtn').onclick=()=>{localStorage.removeItem('ia_session');updateUser();toast('You have logged out.')};
+function vote(id){if(!currentUser){openAuth('login');toast('Log in to vote.');return}toast('Voting is in preview mode. Connect the secure token and payment backend to enable paid votes.')}
+function paymentInfo(method){if(!currentUser){openAuth('login');return}toast(method+' checkout is not connected in this preview. No money has been charged.')}
+$('#postForm').onsubmit=e=>{e.preventDefault();if(!currentUser){openAuth('login');return}const f=$('#postFile').files[0];if(f&&f.size>4*1024*1024){toast('Please choose a file under 4 MB for this preview.');return}
+ const add=dataUrl=>{let p=getPosts();p.unshift({id:Date.now(),title:$('#postTitle').value,creator:currentUser.name,category:$('#postCategory').value,description:$('#postDescription').value,likes:0,votes:0,dataUrl,fileType:f?.type});savePosts(p);render();closeModal('postModal');$('#postForm').reset();toast('Your entry has been added to this browser preview.')};
+ if(f){const r=new FileReader();r.onload=()=>add(r.result);r.readAsDataURL(f)}else add(null)};
+document.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-filter]').forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;render()});
+$('#tapGame').onclick=()=>{score++;$('#gameScore').textContent='Your score: '+score;$('#tapGame').textContent=score%5===0?'🔥 Great run! Tap again':'Tap to play'};
+document.querySelectorAll('.modal').forEach(m=>m.addEventListener('click',e=>{if(e.target===m)m.classList.remove('open')}));
+updateUser();render();
+
+const awardCategories = [
+"Best Male Photographer","Best Female Photographer","Best Wedding Photographer",
+"Best Portrait Photographer","Best Studio Photographer","Best Event Photographer",
+"Best Drone Photographer","Best Creative Photographer","Best Photo Editor",
+"Best Nature Photographer","Best Emerging Photographer","Best Photography Studio",
+"People's Choice Photographer","Iconic Photographer of the Year","Best Photography Studio",
+"Best Photography Brand","Best Photography Business of the Year","Best Customer Experience",
+"Best Photography Portfolio","Best Photography Team","Best Photography Content Creator",
+"Best Social Media Photography Brand","Best Photography Mentor","Best Photography Academy",
+"The Iconic Lens Award","The Golden Shutter Award","The Masterpiece Award",
+"The Visionary Photographer Award","The Excellence in Visual Storytelling Award",
+"Iconic Grand Awards"
+];
+function renderAwards(query=""){
+ const grid=document.getElementById("awardGrid");
+ if(!grid) return;
+ const q=query.trim().toLowerCase();
+ const filtered=awardCategories.map((name,index)=>({name,index})).filter(item=>item.name.toLowerCase().includes(q));
+ grid.innerHTML="";
+ filtered.forEach(item=>{
+  const card=document.createElement("article");card.className="award-card";
+  const num=document.createElement("div");num.className="award-num";num.textContent=String(item.index+1).padStart(2,"0");
+  const content=document.createElement("div");
+  const title=document.createElement("div");title.className="award-name";title.textContent=item.name;
+  const note=document.createElement("div");note.className="award-count";note.textContent="Photography award category";
+  content.append(title,note);card.append(num,content);grid.append(card);
+ });
+ document.getElementById("awardResultCount").textContent=`${filtered.length} of ${awardCategories.length} categories`;
+ if(!filtered.length){const empty=document.createElement("div");empty.className="empty";empty.textContent="No matching award categories. Try another search.";grid.append(empty)}
+}
+const awardSearch=document.getElementById("awardSearch");
+if(awardSearch) awardSearch.addEventListener("input",e=>renderAwards(e.target.value));
+renderAwards();
+
+</script>
+</body></html>
